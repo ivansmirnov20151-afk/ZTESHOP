@@ -1,6 +1,6 @@
-name app : Keyboard
+name app : SBOL Launcher
 creator: ZTE2049
-OP: Клавиатура для быстрого ввода.
+OP: Преложения для костумизации главного экрана и не только!
 verifing: true
-dow: https://github.com/ivansmirnov20151-afk/ZTESHOP/blob/main/Keyboard_1.0.apk
+dow: https://drive.google.com/file/d/1PIsBl9skDvRuZgRi5Y_K0MOm0iUoOwHT/view?usp=drivesdk
 Version: 1.0
